@@ -1,0 +1,1 @@
+"""Reconhecedores do recorte MiniC."""

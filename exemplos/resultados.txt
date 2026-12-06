@@ -1,0 +1,73 @@
+01_chamada.c | esperado: ACEITA
+Tokens: id ( ) ;
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+02_token_extra.c | esperado: REJEITA
+Tokens: id ( ) ; ;
+preditivo: REJEITA
+backtracking: REJEITA
+cyk: REJEITA
+
+03_precedencia.c | esperado: ACEITA
+Tokens: id = num_int + num_int * num_int ;
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+04_controle.c | esperado: ACEITA
+Tokens: { if ( id ) { id ( ) ; } else { id = num_int ; } while ( id ) { id = id - num_int ; } }
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+05_sem_fecho.c | esperado: REJEITA
+Tokens: id ( ;
+preditivo: REJEITA
+backtracking: REJEITA
+cyk: REJEITA
+
+06_vazia.c | esperado: REJEITA
+Tokens: ε
+preditivo: REJEITA
+backtracking: REJEITA
+cyk: REJEITA
+
+07_comando_vazio.c | esperado: ACEITA
+Tokens: ;
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+08_so_nome.c | esperado: REJEITA
+Tokens: id
+preditivo: REJEITA
+backtracking: REJEITA
+cyk: REJEITA
+
+09_programa.c | esperado: ACEITA
+Tokens: int main ( ) { int id = num_int ; float id = num_real ; double id ; for ( id = num_int ; id < num_int ; id = id + num_int ) { id ( ) ; } do { id = id - num_int ; } while ( id > num_int ) ; return id ; }
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+10_operando.c | esperado: REJEITA
+Tokens: id = num_int * ;
+preditivo: REJEITA
+backtracking: REJEITA
+cyk: REJEITA
+
+11_para_opcional.c | esperado: ACEITA
+Tokens: { for ( ; ; ) { } }
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+12_expressao_id.c | esperado: ACEITA
+Tokens: id ;
+preditivo: ACEITA
+backtracking: ACEITA
+cyk: ACEITA
+
+Todos os resultados conferem.

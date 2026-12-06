@@ -1,0 +1,12 @@
+01_chamada.c,ACEITA
+02_token_extra.c,REJEITA
+03_precedencia.c,ACEITA
+04_controle.c,ACEITA
+05_sem_fecho.c,REJEITA
+06_vazia.c,REJEITA
+07_comando_vazio.c,ACEITA
+08_so_nome.c,REJEITA
+09_programa.c,ACEITA
+10_operando.c,REJEITA
+11_para_opcional.c,ACEITA
+12_expressao_id.c,ACEITA
